@@ -26,6 +26,7 @@ These are the things that need to be finished in django-starsweb and related app
   use in a game
 - [ ] as a player, I can mark myself as ready on the game
 - [ ] as a game owner, I can begin the game
+- [ ] as a game owner, I can successfully trigger the underlying Stars binary using Wine
 - [ ] as a game owner, I can have score graphs and tables update
   automatically
 - [ ] as an observer, I can view the scores and score graphs
