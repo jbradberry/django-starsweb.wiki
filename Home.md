@@ -63,6 +63,7 @@ These are the things that need to be finished in django-starsweb and related app
 - [ ] as a player, I can see the status of how many unread messages I have
 - [ ] as a site owner, I can have the most up-to-date secure version of
   Django
+- [ ] as a site owner, I can view analytics for the site
 - [ ] as an observer, I can have a feed of newspaper articles from a game
   or games
 - [ ] as an observer, I can have a feed of changes to race pages
