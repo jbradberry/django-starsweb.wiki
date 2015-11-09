@@ -30,6 +30,7 @@ These are the things that need to be finished in django-starsweb and related app
 - [ ] as a game owner, I can successfully trigger the underlying Stars binary using Wine
 - [ ] as a game owner, I can have score graphs and tables update
   automatically
+  - and the rank graph is not inverted
 - [ ] as an observer, I can view the scores and score graphs
 - [ ] as an observer, I can filter the score graphs
 - [ ] as a game owner, I can specify the timing for my game and have it
