@@ -31,8 +31,8 @@ These are the things that need to be finished in django-starsweb and related app
 - [ ] as a game owner, I can have score graphs and tables update
   automatically
   - and the rank graph is not inverted
-- [ ] as an observer, I can view the scores and score graphs
-- [ ] as an observer, I can filter the score graphs
+- [x] as an observer, I can view the scores and score graphs
+- [x] as an observer, I can filter the score graphs
 - [ ] as a game owner, I can specify the timing for my game and have it
   automatically force generate at that time
 - [ ] as a set of players, we can have the game autogenerate if we all
