@@ -16,6 +16,7 @@ These are the things that need to be finished in django-starsweb and related app
 - [ ] as a user, I can upload images
 - [ ] as a player, I can create webpages for my race using a markup
   language
+- [ ] as a site owner, I can be reasonably sure that the users' markup is being sanitized
 - [ ] as a player, I can attach images to my race's webpages
 - [ ] as a player, I can upload my race file
 - [ ] as a player, I can download my race file
