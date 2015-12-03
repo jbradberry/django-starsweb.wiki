@@ -20,8 +20,8 @@ These are the things that need to be finished in django-starsweb and related app
 - [ ] as a player, I can attach images to my race's webpages
 - [ ] as a player, I can upload my race file
 - [ ] as a player, I can download my race file
-- [ ] as a user, I can upload race files for future use
-- [ ] as a user, I can download my saved race files
+- [x] as a user, I can upload race files for future use
+- [x] as a user, I can download my saved race files
 - [ ] as a user, I can manage my race pool
 - [ ] as a player, I can choose one of my previous uploaded race files for
   use in a game
