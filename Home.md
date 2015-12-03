@@ -23,7 +23,7 @@ These are the things that need to be finished in django-starsweb and related app
 - [x] as a user, I can upload race files for future use
 - [x] as a user, I can download my saved race files
 - [ ] as a user, I can manage my race pool
-- [ ] as a player, I can choose one of my previous uploaded race files for
+- [x] as a player, I can choose one of my previous uploaded race files for
   use in a game
 - [ ] as a player, I can mark myself as ready on the game
 - [ ] as a game owner, I can begin the game
